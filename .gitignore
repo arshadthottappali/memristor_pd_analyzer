@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/
+build*/
+dist*/
+results/*
+!results/.gitkeep
+raw_data/
+*.dat
+semantic-review/
+.DS_Store
